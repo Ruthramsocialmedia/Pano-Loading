@@ -1,0 +1,23 @@
+#: locale=en
+
+## Action
+
+### URL
+WebFrame_046AD2BC_0A4E_26D8_418E_B667E7D7A73A.url = https://montfort-loading.netlify.app/
+
+## Media
+
+### Audio
+audiores_18D26330_0ACE_27E8_4174_E74181B23170.mp3Url = media/audio_19A3D571_0ACE_2268_41A5_291E187BAD63_en.mp3
+
+### Audio Subtitles
+
+### Title
+panorama_06F92672_0A42_EE6B_419E_A005048D69AE.label = Aerial View
+
+## Tour
+
+### Description
+
+### Title
+tour.name = School Loading Screen
